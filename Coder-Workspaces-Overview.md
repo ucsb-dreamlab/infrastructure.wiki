@@ -15,3 +15,38 @@ Coder workspaces are virtual machines (VMs) running a Linux-based operating syst
 
 Your coder workspace is automatically configured with an ssh public key. Once you've logged in, you'll find the public key in your account settings, under [SSH Keys](https://coder.dreamlab.ucsb.edu/settings/ssh-keys). You can use the public key to authenticate with git-based services like GitHub and GitLab. 
 
+## Special Use Cases
+
+### Connecting Your Workspace to the Library VPN
+
+> [!NOTE] 
+> These instructions are for connecting to the *Library VPN* by library staff.
+
+1. Login to the VPN portal (https://vpn.library.ucsb.edu) using your library account.
+2. Download the VPN connection profile: it's a file called `client.ovpn`
+3. Upload the `client.ovpn` file to your workspace. You can use the File Browser tool to do that.
+4. Install the VPN client on the Workspace virtual machine: run the following commands in the terminal.
+
+```sh
+sudo apt install -y apt-transport-https curl
+sudo mkdir -p /etc/apt/keyrings
+sudo sh -c 'curl -sSfL https://packages.openvpn.net/packages-repo.gpg >/etc/apt/keyrings/openvpn.asc'
+sudo sh -c 'echo "deb [signed-by=/etc/apt/keyrings/openvpn.asc] https://packages.openvpn.net/openvpn3/debian noble main" >>/etc/apt/sources.list.d/openvpn3.list'
+sudo apt update
+sudo apt install -y openvpn3
+```
+5. With `openvpn3` installed, you can import the previously uploaded connection profile.
+
+```sh
+openvpn3 config-import --config $client.ovpn
+```
+
+6. Start a VPN session with the following command. You will prompted to enter your library account credentials.
+
+```
+openvpn3 session-start --config client.ovpn
+```
+
+
+
+
