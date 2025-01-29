@@ -1,6 +1,6 @@
 Coder workspaces are virtual machines (VMs) running a Linux-based operating system on computing infrastructure provided by the [College of Letters and Science IT](https://www.lsit.ucsb.edu/). Anyone with an active UCSB Net ID may create a workspace.
 
-## To create a workspace
+## Creating a Workspace
 
 - Visit https://coder.dreamlab.ucsb.edu. 
 - Log in using UCSB single sign-on (via Google).
@@ -49,8 +49,10 @@ openvpn3 config-import --config $client.ovpn
 openvpn3 session-start --config client.ovpn
 
 # disconnect the session
-openvpn3 session-manage --disconnect
+openvpn3 session-manage --disconnect --config client.ovpn
 ```
 
+> [!WARNING]
+> DNS name resolution seems to be broken after disconnecting. I got it working again with `sudo systemctl restart systemd-resolved`
 
 
