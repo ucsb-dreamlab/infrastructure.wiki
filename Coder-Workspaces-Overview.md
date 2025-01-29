@@ -20,10 +20,10 @@ Your coder workspace is automatically configured with an ssh public key. Once yo
 ### Connecting Your Workspace to the Library VPN
 
 > [!NOTE] 
-> These instructions are for connecting to the *Library VPN* by library staff.
+> These instructions are for connecting to the *Library VPN*, used by library staff.
 
 1. Login to the VPN portal (https://vpn.library.ucsb.edu) using your library account.
-2. Download the VPN connection profile: it's a file called `client.ovpn`
+2. Near the bottom of the page, download the VPN connection profile. It's a file called `client.ovpn`.
 3. Upload the `client.ovpn` file to your workspace. You can use the File Browser tool to do that.
 4. Install the VPN client on the Workspace virtual machine: run the following commands in the terminal.
 
@@ -35,18 +35,22 @@ sudo sh -c 'echo "deb [signed-by=/etc/apt/keyrings/openvpn.asc] https://packages
 sudo apt update
 sudo apt install -y openvpn3
 ```
+
 5. With `openvpn3` installed, you can import the previously uploaded connection profile.
 
 ```sh
 openvpn3 config-import --config $client.ovpn
 ```
 
-6. Start a VPN session with the following command. You will prompted to enter your library account credentials.
+6. Start a VPN session with the following command. You will bve prompted to enter your library account credentials.
 
 ```
+# start a vpn session
 openvpn3 session-start --config client.ovpn
-```
 
+# disconnect the session
+openvpn3 session-manage --disconnect
+```
 
 
 
