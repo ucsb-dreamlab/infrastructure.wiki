@@ -57,11 +57,11 @@ openvpn3 session-manage --disconnect --config client.ovpn
 
 ## Administering The Service
 
-The service is administered primarily by Seth Erickson, in the library. Members of the LSIT teams also have admin privileges, allowing them to manage users and workspace templates. 
+The service is administered primarily by Seth Erickson, in the library. Members of LSIT also have admin privileges, allowing them to manage users and workspace templates. 
 
 ### Messaging Users
 
-Currently, the easiest way to communicate with users of the service is by generating a list of contacts and sending an email (with user addresses BCCed). Fortunately, the coder CLI makes it easy to generate a list of all users. If you have user admin privileges, you can:
+Currently, the easiest way to communicate with users is by generating a list of contacts and sending an email (with user addresses BCCed). Fortunately, the coder CLI makes it easy to generate a list of all users. If you have user admin privileges, you can:
 
 ```sh
 # authenticate with the service:
