@@ -55,4 +55,21 @@ openvpn3 session-manage --disconnect --config client.ovpn
 > [!WARNING]
 > DNS name resolution seems to be broken after disconnecting. I got it working again with `sudo systemctl restart systemd-resolved`
 
+## Administering The Service
+
+The service is administered primarily by Seth Erickson, in the Library. The LSIT teams has also be been given admin privileges, allowing them to manage users and workspace templates. 
+
+### Messaging to Users
+
+Currently, the easiest way to communicate with users of the service is by generating a list of contacts and sending an email (with user addresses BCCed). Fortunately, the coder CLI makes it easy to generate a list of all users. If you have user admin privileges, you can:
+
+```sh
+# authenticate with the service:
+coder login coder.dreamlab.ucsb.edu
+
+# list emails
+coder users list --column email
+```
+
+You can run these commands from a coder workspace to avoid installing the cli on your personal computer!
 
