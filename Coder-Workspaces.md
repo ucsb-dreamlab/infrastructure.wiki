@@ -57,7 +57,7 @@ openvpn3 session-manage --disconnect --config client.ovpn
 
 ## Administering The Service
 
-The service is administered primarily by Seth Erickson, in the Library. The LSIT teams has also be been given admin privileges, allowing them to manage users and workspace templates. 
+The service is administered primarily by Seth Erickson, in the library. Members of the LSIT teams also have admin privileges, allowing them to manage users and workspace templates. 
 
 ### Messaging Users
 
