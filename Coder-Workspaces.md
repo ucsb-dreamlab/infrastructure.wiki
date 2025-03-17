@@ -73,3 +73,11 @@ coder users list --column email
 
 You can run these commands from a coder workspace to avoid installing the cli on your personal computer!
 
+Here is an email template:
+
+> Hello!
+> You're receiving this email because you've logged in to the Dreamlab Coder workspace (https://coder.dreamlab.ucsb.edu/). 
+> ...
+> Please let me know if you have any questions or feedback. If you'd like to be more involved in this project you can [submit issues](https://github.com/ucsb-dreamlab/infrastructure/issues) on the GitHub repo, or suggest improvements to [the wiki](https://github.com/ucsb-dreamlab/infrastructure/wiki/Coder-Workspaces-Overview). This is very much work in progress!
+> Thanks!
+> Seth
