@@ -1,15 +1,59 @@
-Coder workspaces are virtual machines (VMs) running a Linux-based operating system on computing infrastructure provided by the [College of Letters and Science IT](https://www.lsit.ucsb.edu/). Anyone with an active UCSB Net ID may create a workspace.
+Coder workspaces are virtual machines running a Linux-based operating system (Ubuntu 24.04 LTS) on computing infrastructure provided by the [College of Letters and Science IT](https://www.lsit.ucsb.edu/). 
+
+Anyone with an active UCSB Net ID may create a workspace and use it for the duration of the quarter (see policies below). You can use your workspace for data science projects (without needing to install software on your personal computer) or to learn about Linux system management.
+
+Each workspace VM includes the following:
+
+| Resource         | Description                                                     |
+| :--------------- | :-------------------------------------------------------------- |
+| CPU              | 2 vCPUs                                                         |
+| Memory           | 8 GiB                                                           |
+| Disk Storage     | 15 GB for OS and 64 GB for user data (‘/home’ directory)        |
+| Operating System | Ubuntu Linux (24.04 LTS)                                        |
+| Software         | R (v4.4.2) ; RStudio Server (2024.12.0+467); Python (v 3.12.3). |
+
+Additional software can be installed, using `sudo apt install` command.
+
+## Policies
+
+* **Data stored on the workspace is not backed up.** You are responsible for maintaining backups of your data.  
+* All workspaces are automatically deleted at the end of each quarter. The end of the Spring 2025 quarter is **June 13th**.  
+* You may create and use **one workspace at a time**. If you have multiple active workspaces, they may be deleted without notice.  
+* Workspaces may be inaccessible during scheduled maintenance windows, which will be announced by email.  
+* Your workspaces will “stop” (shut off) automatically after **four hours** of inactivity to conserve resources. To resume the workspace, click the “start” button in the top right corner of the workspace page.  
+* You may install additional software on the VM as needed.   
+* Your workspace may be accessed by staff in the Library or LSIT. **Do not store confidential or sensitive information in your workspace**.
 
 ## Creating a Workspace
 
-- Visit https://coder.dreamlab.ucsb.edu. 
-- Log in using UCSB single sign-on (via Google).
-- After logging in, you should see a button to create a workspace. 
-- Give your workspace a name, review the polices, and click "Create"
-- It may take a few minutes to build the machine. 
+To create a workspace visit https://coder.dreamlab.ucsb.edu.
+
+- Click the UCSB Login button to log in using UCSB SSO (via Google). 
+- Click the button to create a Dreamlab Workspace. 
+
+On the "Create Workspace" page:
+
+- Give your workspace a name (or use the suggested name).
+- Check the "I understand the usage policies" box.
+- Select additional software that you would like to be installed automatically:
+  - Rstudio: to enable the RStudio server web interface.
+  - JupyterLab: for working with Jupyter notebooks.
+  - Visual Studio Code (Desktop): for connecting to the workspace from your personal computer using VS Code.
+  - Visual Studio Code (Web): to enable the browser-based VS Code service.
+- Click "Create Workspace" at the bottom of the form.
+
+It may take a few minutes to create the VM and install the software. When the process is complete, you should see an interface like this (depending on the software you selected):
 
 ![Coder Workspace Page](https://github.com/user-attachments/assets/ee6e620e-81a1-40cb-bde2-46ee85b24d69)
 
+## The Workspace Lifecycle
+
+Your workspace will shut down automatically after four hours of inactivity. To resume the workspace, you need to click the "Start" button in the upper-right corner of the workspace page.
+
+When you are done with your workspace, you can delete it by selecting Delete in the drop-down menu in the upper-right corner of the workspace page. 
+
+> [!WARNING] 
+> Deleting the workspace deletes all files on the workspace!
 
 ## Integrating with GitHub/GitLab
 
