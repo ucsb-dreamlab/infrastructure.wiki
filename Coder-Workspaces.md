@@ -12,7 +12,7 @@ Each workspace VM includes the following:
 | Operating System | Ubuntu Linux (24.04 LTS)                                        |
 | Software         | R (v4.4.2) ; RStudio Server (2024.12.0+467); Python (v 3.12.3). |
 
-Additional software can be installed, using `sudo apt install` command.
+Additional software can be installed, using the `sudo apt install` command.
 
 ## Policies
 
