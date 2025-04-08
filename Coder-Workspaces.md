@@ -61,6 +61,19 @@ Your coder workspace is automatically configured with an ssh public key. Once yo
 
 ## Special Use Cases
 
+### Accessing Shared Datasets
+
+> [!WARNING] 
+> These instructions are experimental!
+
+Some DREAM Lab datasets are stored on an NFS server that can be accessed from the workspace
+
+```
+sudo apt install nfs-common
+sudo mkdir /mnt/datasets
+sudo mount 10.2.17.91:/mnt/datasets /mnt/datasets
+```
+
 ### Connecting Your Workspace to the Library VPN
 
 > [!NOTE] 
