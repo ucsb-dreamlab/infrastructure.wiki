@@ -1,3 +1,5 @@
+https://coder.dreamlab.ucsb.edu
+
 Coder workspaces are on-demand virtual machines with commonly used data science tools. They run a Linux-based operating system (Ubuntu 24.04 LTS) on computing infrastructure provided by [College of Letters and Science IT](https://www.lsit.ucsb.edu/). 
 
 Anyone with an active UCSB Net ID may create a workspace and use it for the duration of the quarter (see policies below). You can use your workspace for data science projects (without needing to install software on your personal computer) or to learn about Linux system management.
