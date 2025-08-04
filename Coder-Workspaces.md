@@ -87,11 +87,11 @@ npm install -g @google/gemini-cli
 gemini
 ```
 
-The first time you run the Gemini CLI, you will be prompted to authenticate: You will
-need to copy and paste a very long URL into your browser window, and then copy and paste
-the resulting authentication key back into the terminal.
+The first time you run the Gemini CLI, you will be prompted to authenticate: you will
+need to copy and paste a very long URL into your browser window, and then copy and paste the
+authentication key on the webpage back into the terminal.
 
-Also not, it's best to run gemini inside a project directory, not your home directory.
+Also note, it's best to run gemini inside a project directory, not your home directory.
 
 
 
