@@ -19,7 +19,7 @@ Additional software can be installed, using the `sudo apt install` command.
 ## Policies
 
 * **Data stored on the workspace is not backed up.** You are responsible for maintaining backups of your data.  
-* All workspaces are automatically deleted at the end of each quarter. The end of the Spring 2025 quarter is **June 13th**.  
+* All workspaces are automatically deleted at the [end of each quarter](https://registrar.sa.ucsb.edu/calendars/academic-calendars). 
 * You may create and use **one workspace at a time**. If you have multiple active workspaces, they may be deleted without notice.  
 * Workspaces may be inaccessible during scheduled maintenance windows, which will be announced by email.  
 * Your workspaces will “stop” (shut off) automatically after **four hours** of inactivity to conserve resources. To resume the workspace, click the “start” button in the top right corner of the workspace page.  
@@ -62,6 +62,38 @@ When you are done with your workspace, you can delete it by selecting Delete in 
 Your coder workspace is automatically configured with an ssh public key. Once you've logged in, you'll find the public key in your account settings, under [SSH Keys](https://coder.dreamlab.ucsb.edu/settings/ssh-keys). You can use the public key to authenticate with git-based services like GitHub and GitLab. 
 
 ## Special Use Cases
+
+### Installing Gemini CLI
+
+Google's [Gemini CLI](https://github.com/google-gemini/gemini-cli) is a command-line AI coding agent. UCSB faculty and staff
+should be able to use the CLI with existing UCSB Google accounts. 
+
+To install the Gemini CLI on a coder workspace:
+
+```sh
+# Download and install nvm:
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+
+# in lieu of restarting the shell
+\. "$HOME/.nvm/nvm.sh"
+
+# Download and install Node.js:
+nvm install 22
+
+# Install Gemini CLI
+npm install -g @google/gemini-cli
+
+# Run Gemini
+gemini
+```
+
+The first time you run the Gemini CLI, you will be prompted to authenticate: You will
+need to copy and paste a very long URL into your browser window, and then copy and paste
+the resulting authentication key back into the terminal.
+
+Also not, it's best to run gemini inside a project directory, not your home directory.
+
+
 
 ### Accessing Shared Datasets
 
